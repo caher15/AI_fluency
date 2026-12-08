@@ -35,7 +35,7 @@
 
 ### 3.2 Datos (Data)
 - Hubo una **explosión de datos digitales** disponibles para entrenar.
-- Los modelos aprenden de fuentes como **la web, libros, repositorios de código**, etc.
+- Los modelos aprenden de fuentes como **la web, libros y repositorios de código**.
 - Más datos y más variados → el modelo ve más ejemplos de cómo se usa el lenguaje.
 
 ### 3.3 Cómputo (Computation)
@@ -51,7 +51,7 @@
 Se descubrió que **al aumentar el cómputo, los datos y el tamaño del modelo, sus capacidades mejoran de forma predecible**.
 
 ```
-más datos + más cómputo + más parámetros  →  modelo más capaz
+más datos + más cómputo + más parámetros  ->  modelo más capaz
 ```
 
 Esto explica por qué en los últimos años los modelos han mejorado tan rápido: se ha invertido en escalar los tres ingredientes.
@@ -81,9 +81,9 @@ Es la **"memoria de trabajo"** de la IA durante una conversación.
 Contiene:
 - Tus prompts (mensajes).
 - Las respuestas de la IA.
-- Cualquier otra información que hayas compartido (documentos, código, imágenes…).
+- Cualquier otra información que hayas compartido (documentos, código, imágenes).
 
-⚠️ **Limitación:** la IA **no puede acceder a contenido fuera de su ventana de contexto actual**. Si algo no está ahí (o ya quedó fuera porque la conversación es muy larga), el modelo no lo "ve".
+**Limitación:** la IA **no puede acceder a contenido fuera de su ventana de contexto actual**. Si algo no está ahí (o ya quedó fuera porque la conversación es muy larga), el modelo no lo "ve".
 
 > Analogía: es como un escritorio. Solo puedes trabajar con las hojas que están encima del escritorio; lo que está guardado en otro cuarto no cuenta.
 
@@ -97,7 +97,7 @@ Contiene:
 
 ---
 
-## ✅ Resumen rápido
+## Resumen
 
 - La IA generativa **crea**; la tradicional **analiza**.
 - Un LLM predice el siguiente token y tiene miles de millones de parámetros.

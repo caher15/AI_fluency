@@ -15,7 +15,7 @@ Las preguntas base:
 2. ¿Qué trabajo **debería hacer yo**?
 3. ¿Qué trabajo **le queda mejor a la IA**?
 
-> ⚠️ Delegar **no** es "soltar el volante y olvidarse". Se trata de tomar **decisiones bien pensadas**.
+> Delegar **no** es "soltar el volante y olvidarse". Se trata de tomar **decisiones bien pensadas**.
 
 ---
 
@@ -45,7 +45,7 @@ Preguntas útiles:
 - ¿Este sistema prioriza **velocidad**, **creatividad** o **precisión**?
 - ¿Tiene acceso a internet, archivos, herramientas, o solo a lo que yo le escribo?
 
-💡 La recomendación es **desarrollar tus propias observaciones** (*insights*) probando las herramientas, no solo confiar en lo que se dice de ellas.
+La recomendación es **desarrollar tus propias observaciones** (*insights*) probando las herramientas, no solo confiar en lo que se dice de ellas.
 
 ### 2.3 Task Delegation (delegación de tareas)
 
@@ -53,10 +53,10 @@ Preguntas útiles:
 
 | Modo | Descripción | Ejemplo |
 |---|---|---|
-| 👤 **Solo humano** | Lo haces tú; la IA no aporta o no conviene usarla | Decisiones éticas, información confidencial |
-| 🤝 **Augmentation (aumento)** | Tú y la IA colaboran; la IA potencia tu trabajo | Lluvia de ideas, revisar código juntos |
-| 🤖 **Automation (automatización)** | La IA hace una tarea específica casi sola | Formatear datos, traducir un texto |
-| 🧭 **Agency (agente)** | Un agente de IA actúa **en tu nombre** con más autonomía para completar varios pasos | Investigar, generar un reporte y entregarlo |
+| **Solo humano** | Lo haces tú; la IA no aporta o no conviene usarla | Decisiones éticas, información confidencial |
+| **Augmentation (aumento)** | Tú y la IA colaboran; la IA potencia tu trabajo | Lluvia de ideas, revisar código juntos |
+| **Automation (automatización)** | La IA hace una tarea específica casi sola | Formatear datos, traducir un texto |
+| **Agency (agente)** | Un agente de IA actúa **en tu nombre** con más autonomía para completar varios pasos | Investigar, generar un reporte y entregarlo |
 
 La pregunta clave: **¿qué enfoque es mejor para esta tarea?** ¿Automatizar por completo, colaborar, o hacerlo yo?
 
@@ -72,4 +72,4 @@ Delegation = Problem awareness + Platform awareness + Task delegation
 2. **Platform awareness:** conoce qué puede y qué no puede hacer cada herramienta.
 3. **Task delegation:** decide de forma consciente quién hace qué (humano, IA o ambos).
 
-> 🚗 Delegar no es entregar el volante y desentenderse: es tomar **decisiones cuidadosas** sobre cómo combinar tu criterio con las capacidades de la IA.
+> Delegar no es entregar el volante y desentenderse: es tomar **decisiones cuidadosas** sobre cómo combinar tu criterio con las capacidades de la IA.
